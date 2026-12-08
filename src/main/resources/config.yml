@@ -1,0 +1,12 @@
+# AureliaDeath ayarları
+# Mesajlar messages.yml dosyasındadır. Değişiklikten sonra /deathmsg reload çalıştırın.
+
+settings:
+  # Kapatırsan oyunun kendi (vanilla) ölüm mesajları geri gelir.
+  enabled: true
+  # Ölüm mesajı konsola da yazılsın mı
+  console: true
+  # Ölen oyuncuya sadece kendisine ölüm koordinatını gönder
+  show-coordinates: true
+  # Bu dünyalarda vanilla ölüm mesajları kalır (örnek: [world_nether])
+  disabled-worlds: []

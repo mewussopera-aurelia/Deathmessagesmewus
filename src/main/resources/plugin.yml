@@ -1,0 +1,16 @@
+name: AureliaDeath
+version: '${project.version}'
+main: net.aurelia.death.AureliaDeath
+api-version: '1.21'
+folia-supported: true
+author: Aurelia Network
+description: Ozel olum mesajlari (PvP, mob, dogal sebepler).
+commands:
+  deathmsg:
+    description: Olum mesajlarini yonetir.
+    usage: /<command> [toggle|reload|test]
+    aliases: [olummesaji, dmsg]
+permissions:
+  aureliadeath.admin:
+    description: Yeniden yukleme ve mesaj deneme izni.
+    default: op

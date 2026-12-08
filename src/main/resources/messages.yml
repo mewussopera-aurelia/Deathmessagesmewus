@@ -1,0 +1,172 @@
+# AureliaDeath mesajları
+# Her ölüm türü için birden fazla mesaj yazılabilir, oyun rastgele birini seçer.
+# Kullanılabilir yer tutucular: %player% (ölen), %killer% (öldüren oyuncu), %weapon% (silah), %mob% (canavar adı)
+# Renkler: &#RRGGBB (hex) ve &7 gibi klasik kodlar. Değişiklikten sonra /deathmsg reload çalıştırın.
+
+prefix: "&#A970FF&lᴏ&#C6A0FF&lʟ&#E2CFFF&lᴜ&#FFFFFF&lᴍ &8»"
+
+death:
+  pvp:
+    - "&7&#A970FF%player%&7, &#FF7AC6%killer%&7 ᴛᴀʀᴀꜰɪɴᴅᴀɴ &#FFFFFF%weapon%&7 ɪʟᴇ ᴏʟᴅᴜʀᴜʟᴅᴜ."
+    - "&7&#FF7AC6%killer%&7, &#FFFFFF%weapon%&7 ɪʟᴇ &#A970FF%player%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴜ ʏᴇʀᴇ ꜱᴇʀᴅɪ."
+    - "&7&#A970FF%player%&7, &#FF7AC6%killer%&7 ᴋᴀʀꜱɪꜱɪɴᴅᴀ ꜱᴀɴꜱɪɴɪ ᴋᴀʏʙᴇᴛᴛɪ. (&#FFFFFF%weapon%&7)"
+    - "&7&#FF7AC6%killer%&7, &#A970FF%player%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴜ &#FFFFFF%weapon%&7 ɪʟᴇ ᴍᴀɢʟᴜᴘ ᴇᴛᴛɪ."
+  pvp-projectile:
+    - "&7&#A970FF%player%&7, &#FF7AC6%killer%&7 ᴛᴀʀᴀꜰɪɴᴅᴀɴ ᴜᴢᴀᴋᴛᴀɴ ᴠᴜʀᴜʟᴅᴜ."
+    - "&7&#FF7AC6%killer%&7, &#FFFFFF%weapon%&7 ɪʟᴇ &#A970FF%player%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴜ ɴɪꜱᴀɴ ᴀʟɪᴘ ᴠᴜʀᴅᴜ."
+    - "&7&#A970FF%player%&7, &#FF7AC6%killer%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴜɴ ᴏᴋᴜɴᴅᴀɴ ᴋᴀᴄᴀᴍᴀᴅɪ."
+  mob:
+    - "&7&#A970FF%player%&7, &#FF7AC6%mob%&7 ᴛᴀʀᴀꜰɪɴᴅᴀɴ ᴏʟᴅᴜʀᴜʟᴅᴜ."
+    - "&7&#FF7AC6%mob%&7, &#A970FF%player%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴀ ꜰɪʀꜱᴀᴛ ᴠᴇʀᴍᴇᴅɪ."
+    - "&7&#A970FF%player%&7, &#FF7AC6%mob%&7 ɪʟᴇ ꜱᴀᴠᴀꜱɪ ᴋᴀʏʙᴇᴛᴛɪ."
+  mob-projectile:
+    - "&7&#A970FF%player%&7, &#FF7AC6%mob%&7 ᴛᴀʀᴀꜰɪɴᴅᴀɴ ᴜᴢᴀᴋᴛᴀɴ ᴠᴜʀᴜʟᴅᴜ."
+    - "&7&#FF7AC6%mob%&7 ɴɪꜱᴀɴ ᴀʟᴅɪ, &#A970FF%player%&7 ᴅᴜꜱᴛᴜ."
+    - "&7&#A970FF%player%&7, &#FF7AC6%mob%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴜɴ ᴏᴋᴜɴᴅᴀɴ ᴋᴀᴄᴀᴍᴀᴅɪ."
+  creeper:
+    - "&7&#A970FF%player%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴜɴ ʏᴀɴɪɴᴅᴀ ʙɪʀ ᴄʀᴇᴇᴘᴇʀ ᴘᴀᴛʟᴀᴅɪ."
+    - "&7&#A970FF%player%&7, ᴄʀᴇᴇᴘᴇʀ'ɪɴ ꜱᴇꜱɪɴɪ ᴅᴜʏᴅᴜ ᴀᴍᴀ ᴄᴏᴋ ɢᴇᴄᴛɪ."
+    - "&7&#FF7AC6%mob%&7, &#A970FF%player%&7 ᴏʏᴜɴᴄᴜꜱᴜɴᴜ ʜᴀᴠᴀʏᴀ ᴜᴄᴜʀᴅᴜ."
+  fall:
+    - "&7&#A970FF%player%&7 ʏᴜᴋꜱᴇᴋᴛᴇɴ ᴅᴜꜱᴇʀᴇᴋ ʜᴀʏᴀᴛɪɴɪ ᴋᴀʏʙᴇᴛᴛɪ."
+    - "&7&#A970FF%player%&7 ʏᴇʀᴄᴇᴋɪᴍɪɴᴇ ᴋᴀʀꜱɪ ᴋᴀʏʙᴇᴛᴛɪ."
+    - "&7&#A970FF%player%&7 ᴜᴄᴀʙɪʟᴇᴄᴇɢɪɴɪ ꜱᴀɴᴅɪ."
+  fire:
+    - "&7&#A970FF%player%&7 ᴀʟᴇᴠʟᴇʀᴇ ᴛᴇꜱʟɪᴍ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ʏᴀɴᴀʀᴀᴋ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ᴀᴛᴇꜱʟᴇ ᴏʏɴᴀᴅɪ ᴠᴇ ʏᴀɴᴅɪ."
+  lava:
+    - "&7&#A970FF%player%&7 ʟᴀᴠᴅᴀ ʏᴜᴢᴍᴇʏᴇ ᴄᴀʟɪꜱᴛɪ."
+    - "&7&#A970FF%player%&7 ʟᴀᴠᴀ ᴅᴜꜱᴛᴜ ᴠᴇ ᴇʀɪᴅɪ."
+  drowning:
+    - "&7&#A970FF%player%&7 ꜱᴜᴅᴀ ʙᴏɢᴜʟᴀʀᴀᴋ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ɴᴇꜰᴇꜱɪɴɪ ᴛᴜᴛᴀᴍᴀᴅɪ."
+  starvation:
+    - "&7&#A970FF%player%&7 ᴀᴄʟɪᴋᴛᴀɴ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ᴋᴀʀɴɪɴɪ ᴅᴏʏᴜʀᴍᴀʏɪ ᴜɴᴜᴛᴛᴜ."
+  suffocation:
+    - "&7&#A970FF%player%&7 ʙɪʀ ᴅᴜᴠᴀʀɪɴ ɪᴄɪɴᴅᴇ ꜱɪᴋɪꜱɪᴘ ʙᴏɢᴜʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ɴᴇꜰᴇꜱꜱɪᴢ ᴋᴀʟᴅɪ."
+  void:
+    - "&7&#A970FF%player%&7 ʙᴏꜱʟᴜɢᴀ ᴅᴜꜱᴛᴜ."
+    - "&7&#A970FF%player%&7 ꜱᴏɴꜱᴜᴢʟᴜɢᴜɴ ɪᴄɪɴᴇ ᴅᴜꜱᴛᴜ."
+  lightning:
+    - "&7&#A970FF%player%&7 ʏɪʟᴅɪʀɪᴍ ᴄᴀʀᴘᴍᴀꜱɪʏʟᴀ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ɢᴏᴋʏᴜᴢᴜɴᴜɴ ᴏꜰᴋᴇꜱɪɴᴇ ʏᴀᴋᴀʟᴀɴᴅɪ."
+  explosion:
+    - "&7&#A970FF%player%&7 ᴘᴀᴛʟᴀᴍᴀᴅᴀ ʜᴀʏᴀᴛɪɴɪ ᴋᴀʏʙᴇᴛᴛɪ."
+    - "&7&#A970FF%player%&7 ʜᴀᴠᴀʏᴀ ᴜᴄᴛᴜ."
+  cactus:
+    - "&7&#A970FF%player%&7 ᴅɪᴋᴇɴʟᴇʀᴇ ꜱᴀʀɪʟᴍᴀᴋ ɪꜱᴛᴇᴅɪ."
+    - "&7&#A970FF%player%&7 ʙɪʀ ᴋᴀᴋᴛᴜꜱʟᴇ ᴋᴀᴠɢᴀ ᴇᴛᴛɪ ᴠᴇ ᴋᴀʏʙᴇᴛᴛɪ."
+  freeze:
+    - "&7&#A970FF%player%&7 ᴅᴏɴᴀʀᴀᴋ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ꜱᴏɢᴜɢᴀ ʏᴇɴɪᴋ ᴅᴜꜱᴛᴜ."
+  magic:
+    - "&7&#A970FF%player%&7 ʙᴜʏᴜʟᴜ ᴇᴛᴋɪʟᴇʀʟᴇ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ᴢᴇʜɪʀʟᴇɴᴅɪ ᴠᴇ ʜᴀʏᴀᴛɪɴɪ ᴋᴀʏʙᴇᴛᴛɪ."
+  falling-block:
+    - "&7&#A970FF%player%&7 ᴜᴢᴇʀɪɴᴇ ᴅᴜꜱᴇɴ ʙɪʀ ʙʟᴏᴋʟᴀ ᴇᴢɪʟᴅɪ."
+    - "&7&#A970FF%player%&7 ʙᴀꜱɪɴᴀ ᴅᴜꜱᴇɴ ʙɪʀ ʙʟᴏɢᴀ ʏᴇɴɪᴋ ᴅᴜꜱᴛᴜ."
+  suicide:
+    - "&7&#A970FF%player%&7 ᴋᴇɴᴅɪɴɪ ᴏʏᴜɴᴅᴀɴ ᴄɪᴋᴀʀᴅɪ."
+    - "&7&#A970FF%player%&7 ꜱᴏɴ ᴋᴀʀᴀʀɪɴɪ ᴠᴇʀᴅɪ."
+  kill:
+    - "&7&#A970FF%player%&7 ʙɪʀ ᴋᴏᴍᴜᴛʟᴀ ʏᴏᴋ ᴇᴅɪʟᴅɪ."
+    - "&7&#A970FF%player%&7 ʏᴏɴᴇᴛɪᴄɪ ᴋᴏᴍᴜᴛᴜɴᴀ ʏᴇɴɪᴋ ᴅᴜꜱᴛᴜ."
+  kinetic:
+    - "&7&#A970FF%player%&7 ᴅᴜᴠᴀʀᴀ ᴄᴀʀᴘᴀʀᴀᴋ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ʜɪᴢɪɴᴀ ʏᴇɴɪᴋ ᴅᴜꜱᴛᴜ."
+  cramming:
+    - "&7&#A970FF%player%&7 ᴋᴀʟᴀʙᴀʟɪᴋᴛᴀ ᴇᴢɪʟᴇʀᴇᴋ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ꜱɪᴋɪꜱɪᴘ ᴋᴀʟᴅɪ."
+  thorns:
+    - "&7&#A970FF%player%&7 ᴅɪᴋᴇɴʟɪ ᴢɪʀʜᴀ ᴄᴀʀᴘᴛɪ ᴠᴇ ᴏʟᴅᴜ."
+    - "&7&#A970FF%player%&7 ᴅɪᴋᴇɴ ʏᴀɢᴍᴜʀᴜɴᴀ ᴛᴜᴛᴜʟᴅᴜ."
+  world-border:
+    - "&7&#A970FF%player%&7 ᴅᴜɴʏᴀɴɪɴ ꜱɪɴɪʀɪɴᴅᴀ ʜᴀʏᴀᴛɪɴɪ ᴋᴀʏʙᴇᴛᴛɪ."
+    - "&7&#A970FF%player%&7 ᴅᴜɴʏᴀɴɪɴ ꜱᴏɴᴜɴᴀ ᴜʟᴀꜱᴛɪ."
+  other:
+    - "&7&#A970FF%player%&7 ʜᴀʏᴀᴛɪɴɪ ᴋᴀʏʙᴇᴛᴛɪ."
+    - "&7&#A970FF%player%&7 ᴏʟᴅᴜ."
+
+labels:
+  fist: "ʏᴜᴍʀᴜᴋ"
+  unknown-weapon: "ꜱɪʟᴀʜ"
+
+mobs:
+  zombie: "ᴢᴏᴍʙɪ"
+  skeleton: "ɪꜱᴋᴇʟᴇᴛ"
+  creeper: "ᴄʀᴇᴇᴘᴇʀ"
+  spider: "ᴏʀᴜᴍᴄᴇᴋ"
+  cave_spider: "ᴍᴀɢᴀʀᴀ ᴏʀᴜᴍᴄᴇɢɪ"
+  enderman: "ᴇɴᴅᴇʀᴍᴀɴ"
+  witch: "ᴄᴀᴅɪ"
+  blaze: "ʙʟᴀᴢᴇ"
+  ghast: "ɢʜᴀꜱᴛ"
+  slime: "ʙᴀʟᴄɪᴋ"
+  magma_cube: "ᴍᴀɢᴍᴀ ᴋᴜᴘᴜ"
+  zombie_villager: "ᴢᴏᴍʙɪ ᴋᴏʏʟᴜ"
+  husk: "ʜᴜꜱᴋ"
+  drowned: "ʙᴏɢᴜʟᴍᴜꜱ"
+  stray: "ꜱᴛʀᴀʏ"
+  phantom: "ᴘʜᴀɴᴛᴏᴍ"
+  pillager: "ʏᴀɢᴍᴀᴄɪ"
+  vindicator: "ᴠɪɴᴅɪᴄᴀᴛᴏʀ"
+  evoker: "ᴇᴠᴏᴋᴇʀ"
+  ravager: "ʀᴀᴠᴀɢᴇʀ"
+  vex: "ᴠᴇx"
+  wither_skeleton: "ᴡɪᴛʜᴇʀ ɪꜱᴋᴇʟᴇᴛɪ"
+  wither: "ᴡɪᴛʜᴇʀ"
+  ender_dragon: "ᴇɴᴅᴇʀ ᴇᴊᴅᴇʀʜᴀꜱɪ"
+  piglin: "ᴘɪɢʟɪɴ"
+  piglin_brute: "ᴘɪɢʟɪɴ ʙʀᴜᴛᴇ"
+  zombified_piglin: "ᴢᴏᴍʙɪ ᴘɪɢʟɪɴ"
+  hoglin: "ʜᴏɢʟɪɴ"
+  zoglin: "ᴢᴏɢʟɪɴ"
+  guardian: "ɢᴀʀᴅɪʏᴀɴ"
+  elder_guardian: "ʏᴀꜱʟɪ ɢᴀʀᴅɪʏᴀɴ"
+  shulker: "ꜱʜᴜʟᴋᴇʀ"
+  silverfish: "ɢᴜᴍᴜꜱ ʙᴏᴄᴇᴋ"
+  endermite: "ᴇɴᴅᴇʀᴍɪᴛᴇ"
+  warden: "ᴡᴀʀᴅᴇɴ"
+  wolf: "ᴋᴜʀᴛ"
+  bee: "ᴀʀɪ"
+  iron_golem: "ᴅᴇᴍɪʀ ɢᴏʟᴇᴍ"
+  polar_bear: "ᴋᴜᴛᴜᴘ ᴀʏɪꜱɪ"
+  bogged: "ʙᴏɢɢᴇᴅ"
+  breeze: "ʙʀᴇᴇᴢᴇ"
+
+items:
+  diamond_sword: "ᴇʟᴍᴀꜱ ᴋɪʟɪᴄ"
+  netherite_sword: "ɴᴇᴛʜᴇʀɪᴛᴇ ᴋɪʟɪᴄ"
+  iron_sword: "ᴅᴇᴍɪʀ ᴋɪʟɪᴄ"
+  golden_sword: "ᴀʟᴛɪɴ ᴋɪʟɪᴄ"
+  stone_sword: "ᴛᴀꜱ ᴋɪʟɪᴄ"
+  wooden_sword: "ᴛᴀʜᴛᴀ ᴋɪʟɪᴄ"
+  diamond_axe: "ᴇʟᴍᴀꜱ ʙᴀʟᴛᴀ"
+  netherite_axe: "ɴᴇᴛʜᴇʀɪᴛᴇ ʙᴀʟᴛᴀ"
+  iron_axe: "ᴅᴇᴍɪʀ ʙᴀʟᴛᴀ"
+  golden_axe: "ᴀʟᴛɪɴ ʙᴀʟᴛᴀ"
+  stone_axe: "ᴛᴀꜱ ʙᴀʟᴛᴀ"
+  wooden_axe: "ᴛᴀʜᴛᴀ ʙᴀʟᴛᴀ"
+  bow: "ʏᴀʏ"
+  crossbow: "ᴛᴀᴛᴀʀ ʏᴀʏɪ"
+  trident: "ᴜᴄ ᴅɪꜱʟɪ ᴍɪᴢʀᴀᴋ"
+  mace: "ɢᴜʀᴢ"
+  fishing_rod: "ᴏʟᴛᴀ"
+  diamond_pickaxe: "ᴇʟᴍᴀꜱ ᴋᴀᴢᴍᴀ"
+  netherite_pickaxe: "ɴᴇᴛʜᴇʀɪᴛᴇ ᴋᴀᴢᴍᴀ"
+  iron_pickaxe: "ᴅᴇᴍɪʀ ᴋᴀᴢᴍᴀ"
+  tnt: "ᴛɴᴛ"
+  flint_and_steel: "ᴄᴀᴋᴍᴀᴋ"
+
+messages:
+  player-only: "&#FF5555ʙᴜ ᴋᴏᴍᴜᴛ ꜱᴀᴅᴇᴄᴇ ᴏʏᴜɴᴄᴜʟᴀʀ ᴛᴀʀᴀꜰɪɴᴅᴀɴ ᴋᴜʟʟᴀɴɪʟᴀʙɪʟɪʀ."
+  no-permission: "&#FF5555ʙᴜ ᴋᴏᴍᴜᴛ ɪᴄɪɴ ʏᴇᴛᴋɪɴ ʏᴏᴋ."
+  reloaded: "&#55FF55ᴀʏᴀʀʟᴀʀ ᴠᴇ ᴍᴇꜱᴀᴊʟᴀʀ ʏᴇɴɪᴅᴇɴ ʏᴜᴋʟᴇɴᴅɪ."
+  toggled-off: "&#FF5555ᴀʀᴛɪᴋ ᴏʟᴜᴍ ᴍᴇꜱᴀᴊʟᴀʀɪɴɪ ɢᴏʀᴍᴇʏᴇᴄᴇᴋꜱɪɴ."
+  toggled-on: "&#55FF55ᴏʟᴜᴍ ᴍᴇꜱᴀᴊʟᴀʀɪɴɪ ʏᴇɴɪᴅᴇɴ ɢᴏʀᴜʏᴏʀꜱᴜɴ."
+  coordinates: "&7ᴏʟᴅᴜɢᴜɴ ᴋᴏɴᴜᴍ: &#A970FF%world% &#FFFFFF%x%, %y%, %z%"
+  unknown-category: "&#FF5555ɢᴇᴄᴇʀꜱɪᴢ ᴋᴀᴛᴇɢᴏʀɪ. ꜱᴇᴄᴇɴᴇᴋʟᴇʀ: &7%list%"
+  help: "&#A970FF/deathmsg toggle &7- &#FFFFFFᴏʟᴜᴍ ᴍᴇꜱᴀᴊʟᴀʀɪɴɪ ᴋᴇɴᴅɪɴ ɪᴄɪɴ ᴀᴄ/ᴋᴀᴘᴀᴛ.\n&#A970FF/deathmsg test <kategori> &7- &#FFFFFFʙɪʀ ᴏʟᴜᴍ ᴍᴇꜱᴀᴊɪɴɪ ᴅᴇɴᴇ (ʏᴇᴛᴋɪʟɪ).\n&#A970FF/deathmsg reload &7- &#FFFFFFᴀʏᴀʀʟᴀʀɪ ʏᴇɴɪᴅᴇɴ ʏᴜᴋʟᴇ (ʏᴇᴛᴋɪʟɪ)."
