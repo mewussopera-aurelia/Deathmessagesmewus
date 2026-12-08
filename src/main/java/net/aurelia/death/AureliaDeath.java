@@ -67,7 +67,6 @@ public class AureliaDeath extends JavaPlugin implements Listener, TabExecutor {
 
     private boolean enabled = true;
     private boolean console = true;
-    private boolean showCoordinates = true;
     private final Set<String> disabledWorlds = new HashSet<>();
 
     // ------------------------------------------------------------------ yasam dongusu
@@ -102,7 +101,6 @@ public class AureliaDeath extends JavaPlugin implements Listener, TabExecutor {
         loadMessages();
         enabled = getConfig().getBoolean("settings.enabled", true);
         console = getConfig().getBoolean("settings.console", true);
-        showCoordinates = getConfig().getBoolean("settings.show-coordinates", true);
         disabledWorlds.clear();
         disabledWorlds.addAll(getConfig().getStringList("settings.disabled-worlds"));
     }
@@ -294,7 +292,7 @@ public class AureliaDeath extends JavaPlugin implements Listener, TabExecutor {
         }
         String template = list.get(ThreadLocalRandom.current().nextInt(list.size()));
         String text = fill(template, "player", player, "killer", killer, "weapon", weapon, "mob", mob);
-        return msg("prefix") + " " + text;
+        return text;
     }
 
     // ------------------------------------------------------------------ olay
@@ -318,14 +316,6 @@ public class AureliaDeath extends JavaPlugin implements Listener, TabExecutor {
         e.deathMessage(null);
         broadcast(comp(text));
 
-        if (showCoordinates) {
-            var loc = victim.getLocation();
-            victim.sendMessage(comp(fill(msg("prefix") + " " + msg("messages.coordinates"),
-                    "world", loc.getWorld().getName(),
-                    "x", String.valueOf(loc.getBlockX()),
-                    "y", String.valueOf(loc.getBlockY()),
-                    "z", String.valueOf(loc.getBlockZ()))));
-        }
     }
 
     private void broadcast(Component message) {
